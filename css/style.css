@@ -382,7 +382,6 @@ header .container{
     color: var(--color-bg-btn);
     border: 1px solid var(--color-bg-btn);
 }
-/*  */
 @media (max-width:1015px) {
      .container{
         width: 95%;
@@ -416,17 +415,6 @@ header .container{
         font-size: 17px;
     }
 }
-
-
-
-
-
-
-
-
-
-
-
 @media (max-width:800px) {
     .container{
         width: 98%;
