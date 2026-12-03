@@ -8,7 +8,7 @@ A modern and responsive landing page for **Audira**, a fictional premium headpho
 
 ## Preview
 
-Explore the website to see its product sections, visual elements, and interactive animations.
+![Pro Audira Website Preview](assets/pro-audira-preview.png)
 
 ## Features
 
